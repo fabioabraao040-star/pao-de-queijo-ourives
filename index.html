@@ -411,17 +411,8 @@ html{scroll-padding-bottom:calc(var(--tabbar-h) + max(env(safe-area-inset-bottom
 .selo-motoboy{display:inline-block;margin-top:2px;background:#b91c1c;color:#fff;
   font-size:.72rem;font-weight:900;letter-spacing:.05em;text-transform:uppercase;
   line-height:1.25;border-radius:8px;padding:6px 8px}
-.alerta-motoboy{display:flex;gap:12px;align-items:flex-start;margin-top:12px;
-  background:#fee2e2;border:3px solid #b91c1c;border-radius:18px;padding:14px 16px;
-  color:#7f1d1d;box-shadow:0 10px 26px rgba(185,28,28,.22)}
-.alerta-motoboy svg{flex:none;color:#b91c1c;margin-top:2px}
-.alerta-motoboy b{display:block;font-size:1.08rem;line-height:1.25;text-transform:uppercase;letter-spacing:.02em}
-.alerta-motoboy span{display:block;margin-top:4px;font-weight:700;font-size:.95rem;line-height:1.4}
-.alerta-motoboy strong{font-weight:900;text-decoration:underline;text-underline-offset:2px}
 .receb-info .taxa{color:#b91c1c;font-size:.95rem;line-height:1.4}
 @media(prefers-color-scheme:dark){
-  .alerta-motoboy{background:#450a0a;color:#fecaca;border-color:#ef4444}
-  .alerta-motoboy svg{color:#fca5a5}
   .receb-info .taxa{color:#fca5a5}
 }
 </style>
@@ -565,11 +556,6 @@ html{scroll-padding-bottom:calc(var(--tabbar-h) + max(env(safe-area-inset-bottom
               <span class="selo-motoboy">Você chama e paga o motoboy</span>
               <small>A loja não chama nem paga a entrega</small>
             </button>
-          </div>
-          <div class="alerta-motoboy" role="alert">
-            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2.5 20h19L12 3Z"/><path d="M12 10v4.5"/><circle cx="12" cy="17.2" r=".6" fill="currentColor"/></svg>
-            <p><b>Atenção: o motoboy é por sua conta</b>
-            <span>Quem <strong>chama e paga o motoboy é você, cliente</strong> — direto para ele. A loja <strong>não chama e não paga</strong> a entrega.</span></p>
           </div>
           <div class="receb-info" id="infoRetirada">
             Retire no mezanino do Bazar Aurélio — Av. dos Ourives, 225, São Paulo/SP.
